@@ -1,0 +1,21 @@
+/* Transitions */
+.btn, .btn-action { transition: transform 0.3s ease, opacity 0.3s ease, background-color 0.3s ease; }
+.btn:hover, .btn-action:hover { transform: scale(1.05); }
+.carte { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.carte:hover { transform: translateY(-6px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+nav a { transition: color 0.3s ease; }
+
+/* Animation */
+@keyframes apparition {
+  0%   { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.hero-texte { animation: apparition 1s ease-out; }
+
+/* Responsive : mobile */
+@media (max-width: 600px) {
+  .header-inner { flex-direction: column; gap: 10px; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  nav a { margin-left: 0; }
+  .hero h1 { font-size: 28px; }
+}

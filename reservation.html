@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rendez-vous Med - Prendre rendez-vous</title>
+  <meta name="description" content="Réservez votre rendez-vous médical en ligne : choisissez l'heure et le type de visite en quelques secondes.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ameliorations.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="logo.png" alt="Logo Rendez-vous Med"><span>Rendez-vous Med</span></a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="reservation.html">Prendre RDV</a>
+        <a href="secretaire.html">Secrétaire</a>
+        <a href="suivi.html">Suivi</a>
+        <a href="apropos.html">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bloc">
+      <div class="container">
+        <h2>Prendre un rendez-vous</h2>
+        <form id="form-rdv" class="formulaire">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" placeholder="Ex : Ali Ben Salah" required>
+
+          <label for="telephone">Téléphone</label>
+          <input type="tel" id="telephone" name="telephone" placeholder="8 chiffres" maxlength="8" pattern="[0-9]{8}" required>
+
+          <label for="heure">Heure (matin)</label>
+          <select id="heure" name="heure" required></select>
+
+          <label for="type">Type de visite</label>
+          <select id="type" name="type">
+            <option value="Consultation">Consultation</option>
+            <option value="Contrôle">Contrôle (gratuit)</option>
+          </select>
+          <p class="prix" id="prix-affiche"></p>
+
+          <label for="motif">Motif de la consultation</label>
+          <textarea id="motif" name="motif" rows="3" placeholder="Ex : fièvre, douleur..." required></textarea>
+
+          <button type="submit" class="btn">Réserver</button>
+          <p id="message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Rendez-vous Med</p>
+  </footer>
+
+  <script src="outils.js"></script>
+  <script src="reservation.js"></script>
+</body>
+</html>

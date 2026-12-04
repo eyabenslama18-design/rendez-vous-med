@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rendez-vous Med - Accueil</title>
+  <meta name="description" content="Réservez votre rendez-vous médical en ligne et suivez votre place dans la file d'attente. Fini l'attente au cabinet !">
+  <meta property="og:title" content="Rendez-vous Med - Accueil">
+  <meta property="og:description" content="Réservez en ligne, suivez votre place.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ameliorations.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="logo.png" alt="Logo Rendez-vous Med"><span>Rendez-vous Med</span></a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="reservation.html">Prendre RDV</a>
+        <a href="secretaire.html">Secrétaire</a>
+        <a href="suivi.html">Suivi</a>
+        <a href="apropos.html">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grille">
+        <div class="hero-texte">
+          <h1>Fini l'attente au cabinet</h1>
+          <p>Réservez en ligne, suivez votre place</p>
+          <a href="reservation.html" class="btn">Prendre rendez-vous</a>
+        </div>
+        <img class="hero-image" src="image-accueil.png" width="550" height="400" loading="lazy" alt="Patient qui suit sa place dans la file d'attente avec son téléphone">
+      </div>
+    </section>
+
+    <section class="bloc">
+      <div class="container">
+        <h2>Comment ça marche ?</h2>
+        <div class="cartes">
+          <div class="carte">
+            <h3>1. Réservez</h3>
+            <p>Choisissez une heure le matin.</p>
+          </div>
+          <div class="carte">
+            <h3>2. La secrétaire confirme</h3>
+            <p>Votre rendez-vous est validé.</p>
+          </div>
+          <div class="carte">
+            <h3>3. Suivez votre place</h3>
+            <p>Personnes avant vous et heure estimée.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Rendez-vous Med</p>
+  </footer>
+
+  <!-- jQuery : les cartes apparaissent en fondu -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('.carte').hide().each(function (i) {
+        $(this).delay(300 * i).fadeIn(800);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://TON-NOM.github.io/TON-REPO/sitemap.xml

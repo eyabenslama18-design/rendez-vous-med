@@ -1,0 +1,177 @@
+:root {
+  --bleu: #1e6fd9;
+  --bleu-clair: #dbeafe;
+  --vert: #2e7d32;
+  --rouge: #dc2626;
+  --texte: #1f2937;
+  --bordure: #d1d5db;
+  --fond: #f5f8fc;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1; }
+.container { width: 90%; max-width: 1100px; margin: 0 auto; }
+
+/* En-tête */
+header { background: white; color: var(--texte); border-bottom: 4px solid var(--bleu); }
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 18px 0;
+}
+.logo { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: bold; color: var(--bleu); text-decoration: none; }
+.logo img { height: 56px; width: auto; }
+nav a { color: var(--bleu); font-weight: bold; text-decoration: none; margin-left: 20px; }
+nav a:hover { text-decoration: underline; }
+
+/* Titres et blocs */
+.bloc { padding: 50px 0; }
+.bloc.gris { background: #eaf1fb; }
+h2 { text-align: center; font-size: 28px; margin-bottom: 30px; color: var(--bleu); }
+.texte-centre { max-width: 750px; margin: 0 auto; text-align: center; font-size: 17px; }
+
+/* Hero */
+.hero { background: var(--bleu-clair); padding: 50px 0; }
+.hero h1 { font-size: 40px; margin-bottom: 12px; }
+.hero p { font-size: 20px; margin-bottom: 28px; }
+.hero-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.hero-texte { text-align: left; }
+.hero-image { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); }
+
+/* Boutons */
+.btn {
+  display: inline-block;
+  background: var(--vert);
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { opacity: .9; }
+.btn-secondaire { background: var(--bleu); margin-top: 12px; }
+
+/* Cartes */
+.cartes { display: flex; gap: 24px; flex-wrap: wrap; }
+.carte {
+  flex: 1;
+  min-width: 240px;
+  background: white;
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  padding: 28px 22px;
+  text-align: center;
+}
+.carte h3 { margin-bottom: 8px; color: var(--bleu); }
+.grand { font-size: 38px; font-weight: bold; color: var(--bleu); margin: 8px 0; }
+.grand.vert { color: var(--vert); }
+.grand.petit { font-size: 26px; }
+
+.cadre {
+  max-width: 650px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  padding: 24px 28px;
+}
+.cadre p { margin-bottom: 8px; }
+
+/* Formulaires */
+.formulaire {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  padding: 28px;
+}
+.formulaire label { display: block; margin: 14px 0 6px; font-weight: bold; }
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+}
+.formulaire .btn { width: 100%; margin-top: 22px; }
+.erreur { color: var(--rouge); margin-top: 12px; min-height: 20px; }
+.succes { color: var(--vert); margin-top: 12px; min-height: 20px; }
+.prix { margin-top: 12px; font-weight: bold; color: var(--vert); }
+
+/* Tableau (secrétaire) */
+.tableau-conteneur { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border: 1px solid var(--bordure);
+}
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--bordure); }
+th { background: #e5e7eb; }
+.vide { text-align: center; color: #6b7280; padding: 24px; }
+.btn-action {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin: 2px;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+.b-vert { background: var(--vert); }
+.b-rouge { background: var(--rouge); }
+.b-bleu { background: var(--bleu); }
+
+/* Suivi patient */
+.resultat {
+  max-width: 600px;
+  margin: 24px auto 0;
+  background: white;
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+}
+.rappel {
+  max-width: 600px;
+  margin: 20px auto 0;
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  border-radius: 8px;
+  padding: 14px;
+  text-align: center;
+}
+.cache { display: none; }
+
+/* Pied de page */
+footer {
+  background: var(--texte);
+  color: white;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .hero-grille { grid-template-columns: 1fr; }
+  .hero-texte { text-align: center; }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rendez-vous Med - Suivi patient</title>
+  <meta name="description" content="Suivez votre place dans la file d'attente avec votre numéro de téléphone : personnes avant vous et heure estimée.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ameliorations.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="logo.png" alt="Logo Rendez-vous Med"><span>Rendez-vous Med</span></a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="reservation.html">Prendre RDV</a>
+        <a href="secretaire.html">Secrétaire</a>
+        <a href="suivi.html">Suivi</a>
+        <a href="apropos.html">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bloc">
+      <div class="container">
+        <h2>Suivi de mon rendez-vous</h2>
+        <form id="form-suivi" class="formulaire">
+          <label for="tel-suivi">Votre numéro de téléphone</label>
+          <input type="tel" id="tel-suivi" name="telephone" placeholder="8 chiffres" maxlength="8" pattern="[0-9]{8}" required>
+          <button type="submit" class="btn">Voir ma place</button>
+          <p id="message-suivi" class="erreur" role="alert" aria-live="polite"></p>
+        </form>
+
+        <div id="resultat" class="resultat cache">
+          <p>Votre numéro dans la file : <strong id="s-numero"></strong></p>
+          <p>Personnes avant vous</p>
+          <p class="grand" id="s-avant"></p>
+          <p>Heure du rendez-vous : <strong id="s-heure-rdv"></strong></p>
+          <p>Heure estimée : <strong id="s-estimee"></strong></p>
+          <p>Type de visite : <strong id="s-type"></strong></p>
+          <p>Prix : <strong id="s-prix"></strong></p>
+          <p>État : <strong id="s-etat"></strong></p>
+          <p>Un rappel s'affiche 30 minutes avant votre rendez-vous (page ouverte).</p>
+          <button type="button" id="btn-test" class="btn btn-secondaire">Tester le rappel</button>
+        </div>
+
+        <div id="rappel" class="rappel cache" role="alert" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Rendez-vous Med</p>
+  </footer>
+
+  <script src="outils.js"></script>
+  <script src="suivi.js"></script>
+</body>
+</html>
