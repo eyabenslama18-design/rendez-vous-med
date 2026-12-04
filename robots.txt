@@ -1,4 +1,4 @@
-User-agent: *
+&User-agent: *
 Allow: /
 
-Sitemap: https://TON-NOM.github.io/TON-REPO/sitemap.xml
+Sitemap: https://eyabenslama18-design.github.io/rendez-vous-med/
